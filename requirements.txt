@@ -1,0 +1,17 @@
+boto3
+Flask
+Flask_Cors # cross-origin resource sharing for chrome extension
+joblib
+lightgbm
+matplotlib
+mlflow
+dvc
+dvc[s3]
+nltk
+numpy
+pandas
+plotly
+wordcloud
+seaborn
+ipykernel
+-e .
