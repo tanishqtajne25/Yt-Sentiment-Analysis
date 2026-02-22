@@ -5,3 +5,4 @@ __pycache__/
 mlartifacts/
 mlflow.db
 youtube_sentiment.egg-info/
+data/*
