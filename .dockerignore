@@ -1,0 +1,33 @@
+# Ignore the virtual environment
+venv/
+.venv/
+env/
+
+# Ignore Python cache files
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore the frontend code (it runs in the browser, not on the server)
+yt-chrome-plugin-frontend/
+
+# Ignore git and local configurations
+.git/
+.gitignore
+.dockerignore
+
+# Ignore DVC data and cache (unless you specifically need it in the container)
+.dvc/
+/data/
+/models/
+!/lgbm_model.pkl 
+!/tfidf_vectorizer.pkl
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+
+# Ignore local logs and notebooks
+*.log
+notebooks/
+mlruns/

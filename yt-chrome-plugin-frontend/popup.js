@@ -4,8 +4,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const outputDiv = document.getElementById("output");
   const API_KEY = 'AIzaSyBswvh0aLMVrKcycuMVTdAlotiCL-SgYZI';  // Replace with your actual YouTube Data API key
 // const API_URL = 'http://my-elb-2062136355.us-east-1.elb.amazonaws.com:80';   
-  const API_URL = 'http://127.0.0.1:8000';
-  // const API_URL = 'http://23.20.221.231:8080';
+  const API_URL = 'http://52.66.201.133:8000';  // const API_URL = 'http://23.20.221.231:8080';
 
   // Get the current tab's URL
   chrome.tabs.query({ active: true, currentWindow: true }, async (tabs) => {
